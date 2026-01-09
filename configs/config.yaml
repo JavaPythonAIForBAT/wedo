@@ -1,0 +1,38 @@
+server:  
+  port: 8080  
+  mode: debug  
+  
+database:  
+  host: localhost  
+  port: 3306  
+  user: root  
+  password: password  
+  dbname: wedo
+  charset: utf8mb4  
+
+
+redis:  
+  address: localhost:6379  
+  password: ""  
+  db: 0  
+  
+modbus:  
+  address: "192.168.1.100:502"  
+  timeout: 10s  
+  
+billing:  
+  peak_price: 1.2  
+  normal_price: 0.8  
+  valley_price: 0.4  
+  
+notification:  
+  sms:  
+    access_key: "your_access_key"  
+    secret_key: "your_secret_key"  
+  wechat:  
+    app_id: "your_app_id"  
+    app_secret: "your_app_secret"
+  
+jwt:  
+  secret: your-secret-key  
+  expiration: 24h
